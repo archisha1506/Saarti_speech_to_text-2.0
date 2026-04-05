@@ -1,0 +1,22 @@
+# Environments
+.env
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Audio tests & temps
+audio.wav
+test_audio.wav
+*.mp3
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
